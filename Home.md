@@ -1,1 +1,1 @@
-Welcome to the guython-packages wiki!
+Welcome to the GPD wiki!
