@@ -1,0 +1,1 @@
+Guython and the GPD (Guython Package Database) are owned by tgL (this guy Labs) and this guy.
